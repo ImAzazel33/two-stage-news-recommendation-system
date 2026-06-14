@@ -4,8 +4,6 @@ This project builds and evaluates an industry-style two-stage recommender:
 2. **Ranking** applies increasingly expressive models to rank candidates and optimize top-K recommendation quality.
 The system is designed to mirror real-world recommender pipelines, where recall quality in the first stage directly determines the ceiling for ranking performance.
 
-*This is a course project for CSE 847 Machine Learning at Michigan State University.
-
 ## Table of Contents
 1. [Dataset and Preprocessing](#dataset-and-preprocessing)
 2. [Stage 1: Candidate Generation (Recall-Oriented)](#stage-1-candidate-generation-recall-oriented)
